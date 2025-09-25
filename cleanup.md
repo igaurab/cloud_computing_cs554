@@ -48,11 +48,3 @@ aws ec2 release-address --allocation-id eipalloc-00a88f94bcd66323d
 Handle external DNS service configurations:
 
 - **DuckDNS Service**: Navigated to https://www.duckdns.org and deleted domain entries
-- **Route 53 Service**: Removed hosted zones or DNS entries associated with the project
-
-## 7. Certificate Management
-Handle SSL/TLS certificate cleanup:
-
-```bash
-sudo certbot delete --cert-name igaurab.duckdns.org
-```
